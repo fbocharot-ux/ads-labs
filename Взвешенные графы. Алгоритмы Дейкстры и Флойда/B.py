@@ -25,10 +25,7 @@ def dijkstra(graph, start):
 
 num = int(input())
 for _ in range(num):
-    line = input().split()
-    while not line:
-        line = input().split()
-    n, m = map(int, line)
+    n, m = map(int, input().split())
 
     graph = {i: {} for i in range(n)}
     for _ in range(m):
@@ -39,4 +36,3 @@ for _ in range(num):
 
     start = int(input())
     print(*dijkstra(graph, start).values())
-    del graph
