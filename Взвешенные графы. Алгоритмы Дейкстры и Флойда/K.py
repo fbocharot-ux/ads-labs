@@ -15,7 +15,7 @@ for _ in range(m):
         graph[u].append((t_dep, v, t_arr))
 
 visited = [False] * n
-dist = [10**9] * n
+dist = [float('inf')] * n
 dist[0] = 0
 
 for _ in range(n):
@@ -35,4 +35,4 @@ for _ in range(n):
         if dist[min_index] <= t_dep and t_arr < dist[to]:
             dist[to] = t_arr
 
-print(dist[e] if dist[e] != 10**9 else -1)
+print(dist[e] if dist[e] != float('inf') else -1)
